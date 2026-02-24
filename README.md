@@ -1,16 +1,27 @@
-## Hi there 👋
+# Anshuman Naik
 
-<!--
-**anshuman-naik/anshuman-naik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+High school student preparing for a Bachelor's in Artificial Intelligence.  
+Target institutions: PSL (Paris Sciences et Lettres), Paris-Saclay.
 
-Here are some ideas to get you started:
+## Academic Interests
+- Artificial Intelligence & Machine Learning  
+- Mathematics for AI (Linear Algebra, Probability, Calculus)  
+- Scientific Programming with Python  
+- Foundations of Computer Science  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+- Rebuilding machine learning algorithms from scratch  
+- Strengthening mathematical intuition behind models  
+- Writing clear documentation of learning and experiments  
+- Learning French (target level: B2)  
+
+## This GitHub
+This profile documents my academic preparation through:
+- Mathematical notes and explanations  
+- Clean Python implementations  
+- Small experiments and learning logs  
+
+The emphasis is on clarity, rigor, and fundamentals rather than polished applications.
+
+## Long-Term Goal
+To pursue a rigorous education in artificial intelligence with a strong theoretical and research-oriented foundation.
